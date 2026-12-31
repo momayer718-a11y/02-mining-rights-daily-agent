@@ -1,20 +1,22 @@
 # Mining Rights Daily Agent Console
 
-## 项目简介
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-Mining Rights Daily Agent Console 是一个面向矿业主题的日报生成智能体。用户输入主题，例如 `给我生成一份关于 Pilbara 锂矿的今日简报`，系统会完成意图识别、工具调用、工作流追踪和中文 Markdown 简报生成。
+A local agent for generating structured mining-industry daily briefs from a commodity, region or research topic.
 
-Mining Rights Daily Agent Console is a daily brief agent for mining-industry topics. A user enters a prompt such as `给我生成一份关于 Pilbara 锂矿的今日简报`, and the system handles intent parsing, tool orchestration, workflow tracing and structured Chinese Markdown brief generation.
+A planner coordinates news, resource-text and price tools before synthesizing a Chinese Markdown brief with sources, risks and data gaps. The workflow supports Chinese and English inputs and can run with a local template or optional model enhancement.
 
-## 核心能力 / Key Features
+The bundled workflow uses fixture data; it is not a live price feed or a general-purpose PDF extraction service.
 
-- 工作流画布 / Workflow canvas: User Input -> Planner -> mining news, resource PDF and price tools -> Brief Synthesizer -> Markdown Output.
-- 多主题解析 / Multi-topic parsing: 支持锂、镍、铜、稀土、铁矿石、锌等矿业主题的中文、英文和中英混合输入。
-- 结构化简报 / Structured brief: 输出执行摘要、新闻摘要、资源量/储量、价格走势、风险提示、引用来源和数据缺口。
-- DeepSeek V4 Pro 支持 / DeepSeek V4 Pro support: 支持加密 key fallback，也支持无 live model 的本地模板运行。
-- 可测试交付 / Testable delivery: 包含单元测试、QA 报告、Docker 运行方式和独立打包命令。
+## Documentation
 
-## 最新验证 / Latest Validation
+This page is a localized project introduction. Follow the links for the detailed technical documentation.
+
+- [Run guide](RUN.md)
+- [QA report](QA_REPORT.md)
+- [Detailed Chinese guide](README.zh-CN.md)
+
+## Project-reported validation
 
 | Check | Result |
 | --- | --- |
